@@ -1,14 +1,13 @@
 import React, { useRef, useState } from 'react';
 import { ArrowRight, AlertCircle, MessageSquare } from 'lucide-react';
 import { StudentInfo } from '../data/cases';
+import HERO_IMAGE_SRC from '../assets/images/workplace_communication_hero_1795605967251.jpg';
 
 interface StartScreenProps {
   initialStudent: StudentInfo;
   onSubmit: (student: StudentInfo) => void;
 }
 
-const HERO_IMAGE_SRC =
-  '/src/assets/images/workplace_communication_hero_1795605967251.jpg';
 
 export function StartScreen({ initialStudent, onSubmit }: StartScreenProps) {
   const [naam, setNaam] = useState(initialStudent.naam);

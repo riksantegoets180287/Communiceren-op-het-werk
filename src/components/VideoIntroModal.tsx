@@ -8,6 +8,7 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { YOUTUBE_EMBED_URL, YOUTUBE_WATCH_URL } from '../data/cases';
+import VIDEO_PREVIEW_SRC from '../assets/images/video_formal_informal_preview_1795605964672.jpg';
 
 interface VideoIntroModalProps {
   isOpen: boolean;
@@ -16,8 +17,6 @@ interface VideoIntroModalProps {
   onContinue: () => void;
 }
 
-const VIDEO_PREVIEW_SRC =
-  '/src/assets/images/video_formal_informal_preview_1795605964672.jpg';
 
 export function VideoIntroModal({
   isOpen,
